@@ -2,7 +2,7 @@
 # index digest, so amd64 and arm64 hosts get the same release and a moved tag changes nothing.
 # Both are static Go binaries: alpine's musl is no obstacle.
 FROM aquasec/trivy:0.77.0@sha256:6c905f47039ccead7e05e9c452b9a880e02d5a410d7eb6b70fa71fd9f7f54a36 AS trivy
-FROM anchore/grype:v0.122.1@sha256:661583704a253c0448ed63998b5ea2cd9d5a76ee71eedc4aed439b8ce3e93a1c AS grype
+FROM anchore/grype:v0.124.0@sha256:4a04a5aa499cf7b31034a7a64adc098d642ab35b76535db878503dfacf8e9a77 AS grype
 
 # The build context is the monorepo root (the root .dockerignore lets in only what is copied here).
 # npm ci --workspace depinder-server needs only the manifests of the server and of the workspaces it
